@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Collaborative Editor",
+  "description": "A high-performance real-time collaborative document editor using CRDT-inspired synchronization and TipTap rich-text integration.",
+  "requestFramePermissions": []
+}
